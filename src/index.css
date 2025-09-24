@@ -1,0 +1,202 @@
+/* === STRONA GŁÓWNA === */
+.home-landing {
+  background-image: url('/assets/img/contactlist.png');
+}
+
+.btn-home {
+  padding: 14px 28px;
+  font-size: 18px;
+  background-color: hsl(163, 78%, 50%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 0; 
+  transform: translate(-145px, 35px);
+}
+
+.btn-home:hover {
+  background-color: #f9d12f;
+  transform: translate(-145px, 35px) scale(1.05);
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.25);
+}
+
+.welcome-text {
+  display: inline-block; 
+  transform: translate(-145px, -270px);
+}
+
+/* === form === */
+.add-contact-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.add-contact-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.add-contact-form label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+.add-contact-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 25px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.add-contact-form input:focus {
+  border-color: #07094a;
+  outline: none;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #07094a;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #193ed3;
+}
+
+/* === list === */
+.contact-list-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 550px;
+  margin: 30px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.265);
+  background-image: url('/assets/img/contactlistback.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  position: relative;
+}
+
+
+.contact-list-page::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(51, 54, 244, 0.114);
+  border-radius: 12px;
+  z-index: 0;
+}
+
+.contact-list-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-list-page h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0d086a;
+  padding: 40px 20px;
+}
+
+.no-contacts {
+  text-align: center;
+  font-style: italic;
+  color: #ddd;
+}
+
+/* "Back home" */
+.btn-primary {
+  display: block;
+  margin: 40px auto;
+  padding: 10px 20px;
+  background-color: #1a38e1;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #06105d;
+}
+
+/* === card === */
+.contact-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+
+/* icon */
+.contact-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+  border: 2px solid #4b4a54;
+  flex-shrink: 0;
+}
+
+/* contact */
+.contact-info h3 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: #070735;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+/* delete */
+.delete-button {
+  background-color: #eeb0a9;
+  border: none;
+  padding: 8px 15px;
+  color: rgb(244, 102, 102);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.delete-button:hover {
+  background-color: #98180a;
+}

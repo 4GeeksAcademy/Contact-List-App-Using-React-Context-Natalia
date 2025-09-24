@@ -1,32 +1,51 @@
-export const initialStore=()=>{
-  return{
+export const initialStore = () => {
+  return {
     message: null,
-    todos: [
+    contacts: [
       {
         id: 1,
-        title: "Make the bed",
-        background: null,
+        name: "Jane Doe",
+        email: "jane@example.com",
+        phone: "123-456-789",
+        favorite: false,
       },
       {
         id: 2,
-        title: "Do my homework",
-        background: null,
-      }
-    ]
-  }
-}
+        name: "Adam Doe",
+        email: "adam@example.com",
+        phone: "987-654-321",
+        favorite: true,
+      },
+    ],
+    navbarOpen: false,
+  };
+};
+
 
 export default function storeReducer(store, action = {}) {
   switch(action.type){
-    case 'add_task':
-
-      const { id,  color } = action.payload
-
+    case 'toggle_favorite':
+      const { id } = action.payload;
       return {
         ...store,
-        todos: store.todos.map((todo) => (todo.id === id ? { ...todo, background: color } : todo))
+        contacts: store.contacts.map(contact =>
+          contact.id === id ? { ...contact, favorite: !contact.favorite } : contact
+        ),
       };
+
+    case 'toggle_navbar':
+      return {
+        ...store,
+        navbarOpen: !store.navbarOpen,
+      };
+
+    case 'add_contact':
+      return {
+        ...store,
+        contacts: [...store.contacts, action.payload],
+      };
+
     default:
-      throw Error('Unknown action.');
-  }    
+      throw new Error('Unknown action.');
+  }
 }
